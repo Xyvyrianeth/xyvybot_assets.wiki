@@ -5,7 +5,7 @@ An in-depth guide for every board game that can be played with the bot:
 + [3D Tic Tac Toe (Incomplete)](ttt3d)
 + [Connect Four (Incomplete)](connect4)
 + [Ordo](ordo)
-+ [Paper Soccer (Incomplete)](soccer)
++ [Paper Soccer](soccer)
 + [Lines of Action](loa)
 + [Latrones](latrones)
 
