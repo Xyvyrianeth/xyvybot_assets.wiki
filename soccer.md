@@ -6,7 +6,7 @@ Starting with red, players take turns moving a "ball" around a grid of 11x9 poin
 
 ### Movement
 
-The ball can only move in all cardinal directions: up, down, left, right, or any combination of the former two with the latter two. To get the ball to move, simply say the direction you wish to move it in the chat:
+The ball can only move in all cardinal directions: up, down, left, right, and any combination of the former two with the latter two. To get the ball to move, simply say the direction you wish to move it in the chat:
 
 ![](https://raw.githubusercontent.com/Xyvyrianeth/xyvybot_assets/master/wiki/soccer/movement.png)
 
