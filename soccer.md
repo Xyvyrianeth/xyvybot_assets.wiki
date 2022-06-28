@@ -1,6 +1,6 @@
 Paper Soccer is traditionally an [Abstract Strategy](https://wikipedia.org/wiki/Abstract_strategy_game) [paper-and-pen game](https://en.wikipedia.org/wiki/Paper-and-pencil_game), like Sprouts and Dots & Boxes, but can just as easily be played through Discord.
 
-Starting with red, players take turns moving a "ball" around a grid of 11x9 points, moving between them horizontally, vertically, and diagonally, to one of the ends where a goal extends. The player who puts the ball in the correct goal wins.
+Starting with red, players take turns moving a "ball" around a grid of 11x9 points, moving between them horizontally, vertically, and diagonally, to one of the ends where a goal extends. With the red player wanting to put the ball in the blue goal and the blue player wanting to put the ball in the red goal, the player who puts the ball in the correct goal first wins the game.
 
 ***
 
