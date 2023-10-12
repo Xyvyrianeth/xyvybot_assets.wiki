@@ -43,7 +43,7 @@ To continue a multi-jump, use the same format as a regular movement, or just say
 
 If the active player moves a piece so that an opponent's piece is now between two of the active player's pieces, then that opponent's piece becomes "trapped" and cannot be moved.
 
-A trapped piece can be freed if either of the two pieces trapping it get moved become trapped themselves.
+A trapped piece can be freed if either of the two pieces trapping it get moved or become trapped themselves.
 
 The active player cannot move a piece to a position between two opponent's pieces, unless one of them can be trapped by that movement.
 
